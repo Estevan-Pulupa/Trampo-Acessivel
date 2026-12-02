@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar – Trampo Acessível</title>
+<link rel="icon" href="img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Itim&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login" data-auth="guest">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="topstrip"></div>
+<div class="bar-white">
+<a class="logo" href="index.html"><img src="img/logo.png" alt="Trampo Acessível – página inicial"></a>
+<div class="auth-cta"><span>Ainda não tem conta?</span><a class="btn-pill light" href="cadastro.html">Cadastre-se</a></div>
+</div>
+</header>
+<div class="page-bg"><main id="conteudo" tabindex="-1" class="form-wrap">
+<p class="eyebrow">Acesse sua conta</p>
+<h1>Que bom ter você de volta!</h1>
+<p class="lead">Entre para encontrar novas oportunidades inclusivas.</p>
+<form id="form-login" class="card-form" novalidate>
+<p class="req-note">Todos os campos são obrigatórios.</p>
+<div class="field">
+<label for="email">E-mail</label>
+<input class="input" id="email" name="email" type="email" placeholder="seunome@exemplo.com" aria-describedby="err-email" autocomplete="email" inputmode="email" maxlength="254" required>
+<p class="error" id="err-email" role="alert" hidden></p>
+</div>
+<div class="field">
+<label for="senha">Senha</label>
+<input class="input" id="senha" name="senha" type="password" placeholder="Digite sua senha" aria-describedby="err-senha" autocomplete="current-password" required>
+<p class="error" id="err-senha" role="alert" hidden></p>
+</div>
+<p class="error" id="err-login" role="alert" hidden></p>
+<button type="submit" class="btn-mint">Entrar</button>
+<div class="divider"><span>ou entre com</span></div>
+<button type="button" class="btn-social" data-action="soon" data-msg="O login com Google ainda não está disponível."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.58-5.17 3.58-8.81z"/><path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.94-2.91l-3.88-3c-1.08.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.94H1.28v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.29 14.3A7.2 7.2 0 0 1 4.9 12c0-.8.14-1.57.39-2.3v-3.1H1.28A12 12 0 0 0 0 12c0 1.94.46 3.77 1.28 5.4l4.01-3.1z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.6l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75z"/></svg> Entrar com Google</button>
+<button type="button" class="btn-social" data-action="soon" data-msg="O login com Apple ainda não está disponível."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M16.37 1.43c0 1.14-.42 2.2-1.12 3-.75.87-1.98 1.54-3 1.46-.13-1.1.4-2.26 1.07-3 .76-.86 2.06-1.48 3.05-1.46zM20.9 17.2c-.55 1.27-.82 1.84-1.53 2.96-1 1.56-2.4 3.5-4.14 3.52-1.55.02-1.95-1-4.05-.99-2.1.01-2.54 1.01-4.09.99-1.74-.02-3.07-1.77-4.07-3.33C.2 15.9-.1 11.07 1.7 8.3 2.97 6.34 4.98 5.2 6.87 5.2c1.9 0 3.1 1.04 4.67 1.04 1.52 0 2.45-1.04 4.65-1.04 1.67 0 3.44.9 4.7 2.48-4.13 2.26-3.46 8.16.01 9.52z"/></svg> Entrar com Apple</button>
+<a class="form-link" href="cadastro.html">Ainda não tem conta? Cadastre-se</a>
+</form>
+</main></div>
+<noscript><p style="padding:16px;text-align:center">Este site precisa do JavaScript ativado para funcionar.</p></noscript>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script src="js/vagas-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

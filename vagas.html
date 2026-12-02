@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pesquisar vagas – Trampo Acessível</title>
+<link rel="icon" href="img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Itim&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="vagas" data-auth="required">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="topstrip"></div>
+<div class="bar">
+<a class="brand-circle" href="inicio.html" aria-label="Trampo Acessível – página inicial"><img src="img/marca.png" alt=""></a>
+<a class="brand-logo" href="inicio.html"><img src="img/logo-azul.png" alt="Trampo Acessível"></a>
+<form class="search-form" role="search" action="vagas.html">
+<label class="sr-only" for="busca">Procurar por vagas</label>
+<input id="busca" name="q" type="search" placeholder="Procurar por vagas..." autocomplete="off">
+<button type="submit" aria-label="Pesquisar"><img src="img/busca.png" alt=""></button>
+</form>
+<div class="actions"><div class="user-pill">
+<a class="res" href="curriculo.html" aria-label="Meu currículo"><img src="img/curriculo.png" alt=""></a>
+<a class="prof" href="perfil.html" aria-label="Meu perfil"><img src="img/usuario.png" alt=""></a>
+</div></div>
+</div>
+</header>
+<div class="page-bg"><main id="conteudo" tabindex="-1" class="vagas-layout" style="background:#fff">
+<aside class="filters" aria-labelledby="filtros-titulo">
+<div class="f-icon"><img src="img/busca.png" alt=""></div>
+<h1 id="filtros-titulo">Procure por vagas usando filtros por categoria</h1>
+<form id="filtros">
+<fieldset><legend>Deficiências:</legend>
+<label class="opt"><input type="checkbox" name="def" value="Física"><span class="dot" aria-hidden="true"></span><span>Física</span></label>
+<label class="opt"><input type="checkbox" name="def" value="Auditiva"><span class="dot" aria-hidden="true"></span><span>Auditiva</span></label>
+<label class="opt"><input type="checkbox" name="def" value="Intelectual"><span class="dot" aria-hidden="true"></span><span>Intelectual</span></label>
+<label class="opt"><input type="checkbox" name="def" value="Visual"><span class="dot" aria-hidden="true"></span><span>Visual</span></label>
+<label class="opt"><input type="checkbox" name="def" value="Autismo"><span class="dot" aria-hidden="true"></span><span>Autismo</span></label>
+<label class="opt"><input type="checkbox" name="def" value="Psicossocial"><span class="dot" aria-hidden="true"></span><span>Psicossocial</span></label>
+</fieldset>
+<fieldset><legend>Ambiente:</legend>
+<label class="opt"><input type="checkbox" name="amb" value="Presencial"><span class="dot" aria-hidden="true"></span><span>Presencial</span></label>
+<label class="opt"><input type="checkbox" name="amb" value="Híbrido"><span class="dot" aria-hidden="true"></span><span>Híbrido</span></label>
+<label class="opt"><input type="checkbox" name="amb" value="Home Office"><span class="dot" aria-hidden="true"></span><span>Home Office</span></label>
+</fieldset>
+<button type="button" class="btn-clear" id="limpar">Limpar filtros</button>
+</form>
+</aside>
+<section aria-label="Resultados da busca">
+<p id="resultado" class="sr-only" role="status"></p>
+<div id="lista" class="results"></div>
+<p id="vazio" class="no-results" hidden>Nenhuma vaga encontrada com esses filtros. Tente retirar alguma marcação.</p>
+</section>
+</main></div>
+<noscript><p style="padding:16px;text-align:center">Este site precisa do JavaScript ativado para funcionar.</p></noscript>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script src="js/vagas-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

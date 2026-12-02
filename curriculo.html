@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu currículo – Trampo Acessível</title>
+<link rel="icon" href="img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Itim&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="curriculo" data-auth="required">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="topstrip"></div>
+<div class="bar-white has-home">
+<a class="home-link" href="inicio.html" aria-label="Ir para o início"><img src="img/casa.png" alt=""></a>
+<a class="logo" href="inicio.html"><img src="img/logo.png" alt="Trampo Acessível – página inicial"></a>
+<a class="avatar-link" href="perfil.html" aria-label="Meu perfil"><img src="img/usuario.png" alt=""></a>
+</div>
+</header>
+<div class="page-bg"><main id="conteudo" tabindex="-1" class="form-wrap">
+<h1>Monte o seu currículo agora!</h1>
+<form id="form-curriculo" class="card-form" novalidate>
+<p class="req-note">Todos os campos são obrigatórios.</p>
+<div class="field">
+<label for="resumo">Faça um resumo curto destacando suas principais habilidades e objetivos:</label>
+<textarea class="textarea" id="resumo" name="resumo" placeholder="Comece a escrever..." aria-describedby="err-resumo" maxlength="3000" required></textarea>
+<p class="error" id="err-resumo" role="alert" hidden></p>
+</div>
+<div class="field">
+<label for="experiencias">Informe suas experiências: <span class="opt-tag">(opcional)</span></label>
+<input class="input" id="experiencias" name="experiencias" type="text" placeholder="Empresas onde trabalhou, cargos ocupados, atividades realizadas, etc" maxlength="1000">
+</div>
+<div class="field">
+<label for="formacoes">Insira suas formações acadêmicas:</label>
+<input class="input" id="formacoes" name="formacoes" type="text" placeholder="Ensino médio completo, cursos técnicos, ensino superior" aria-describedby="err-formacoes" maxlength="1000" required>
+<p class="error" id="err-formacoes" role="alert" hidden></p>
+</div>
+<fieldset class="field" id="cur-def-field" aria-describedby="err-deficiencia">
+<legend>Tipo de deficiência</legend>
+<p class="hint">Selecione a opção que melhor descreve você.</p>
+<div class="radio-grid">
+<label class="opt"><input type="radio" name="deficiencia" value="Física"><span class="dot" aria-hidden="true"></span><span>Física</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Auditiva"><span class="dot" aria-hidden="true"></span><span>Auditiva</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Intelectual"><span class="dot" aria-hidden="true"></span><span>Intelectual</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Visual"><span class="dot" aria-hidden="true"></span><span>Visual</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Autismo"><span class="dot" aria-hidden="true"></span><span>Autismo</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Psicossocial"><span class="dot" aria-hidden="true"></span><span>Psicossocial</span></label>
+<label class="opt wide"><input type="radio" name="deficiencia" value="Outros"><span class="dot" aria-hidden="true"></span><span>Outros</span></label>
+</div>
+<p class="error" id="err-deficiencia" role="alert" hidden></p>
+</fieldset>
+<div class="field">
+<span class="label" id="laudo-label">Insira o documento digital do laudo médico. (contendo a assinatura digital do profissional)</span>
+<label class="file-box" for="laudo">
+<img src="img/arquivo.png" alt="">
+<span id="laudo-texto">Inserir arquivo...</span>
+<input id="laudo" name="laudo" type="file" accept="application/pdf,.pdf" aria-describedby="laudo-label err-laudo">
+</label>
+<p class="field-hint">Envie o laudo em PDF (até 10 MB).</p>
+<p class="error" id="err-laudo" role="alert" hidden></p>
+</div>
+<p class="done-line">Tudo pronto? Então termine a criação.</p>
+<button type="submit" class="btn-mint">Terminar currículo</button>
+</form>
+</main></div>
+<noscript><p style="padding:16px;text-align:center">Este site precisa do JavaScript ativado para funcionar.</p></noscript>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script src="js/vagas-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

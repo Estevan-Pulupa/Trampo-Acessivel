@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadastro – Trampo Acessível</title>
+<link rel="icon" href="img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Itim&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cadastro" data-auth="guest">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="topstrip"></div>
+<div class="bar-white">
+<a class="logo" href="index.html"><img src="img/logo.png" alt="Trampo Acessível – página inicial"></a>
+<div class="auth-cta"><span>Já tem uma conta?</span><a class="btn-pill" href="login.html">Entrar</a></div>
+</div>
+</header>
+<div class="page-bg"><main id="conteudo" tabindex="-1" class="form-wrap">
+<p class="eyebrow">Crie sua conta</p>
+<h1>Seu próximo passo começa aqui.</h1>
+<p class="lead">Cadastre-se para encontrar oportunidades mais inclusivas.</p>
+<form id="form-cadastro" class="card-form" novalidate>
+<p class="req-note">Todos os campos são obrigatórios.</p>
+<div class="field">
+<label for="email">E-mail</label>
+<input class="input" id="email" name="email" type="email" placeholder="seunome@exemplo.com" aria-describedby="err-email" autocomplete="email" inputmode="email" maxlength="254" required>
+<p class="error" id="err-email" role="alert" hidden></p>
+</div>
+<div class="field">
+<label for="cpf">CPF</label>
+<input class="input" id="cpf" name="cpf" type="text" placeholder="000.000.000-00" aria-describedby="err-cpf" autocomplete="off" inputmode="numeric" maxlength="14" required>
+<p class="error" id="err-cpf" role="alert" hidden></p>
+</div>
+<div class="field">
+<label for="nome">Nome completo</label>
+<input class="input" id="nome" name="nome" type="text" placeholder="Digite seu nome completo" aria-describedby="err-nome" autocomplete="name" maxlength="120" required>
+<p class="error" id="err-nome" role="alert" hidden></p>
+</div>
+<div class="field">
+<label for="idade">Idade</label>
+<input class="input" id="idade" name="idade" type="text" placeholder="Digite sua idade" aria-describedby="err-idade" autocomplete="off" inputmode="numeric" maxlength="3" required>
+<p class="error" id="err-idade" role="alert" hidden></p>
+</div>
+<fieldset class="field" id="cad-def-field" aria-describedby="err-deficiencia">
+<legend>Tipo de deficiência</legend>
+<p class="hint">Selecione a opção que melhor descreve você.</p>
+<div class="radio-grid">
+<label class="opt"><input type="radio" name="deficiencia" value="Física"><span class="dot" aria-hidden="true"></span><span>Física</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Auditiva"><span class="dot" aria-hidden="true"></span><span>Auditiva</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Intelectual"><span class="dot" aria-hidden="true"></span><span>Intelectual</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Visual"><span class="dot" aria-hidden="true"></span><span>Visual</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Autismo"><span class="dot" aria-hidden="true"></span><span>Autismo</span></label>
+<label class="opt"><input type="radio" name="deficiencia" value="Psicossocial"><span class="dot" aria-hidden="true"></span><span>Psicossocial</span></label>
+<label class="opt wide"><input type="radio" name="deficiencia" value="Outros"><span class="dot" aria-hidden="true"></span><span>Outros</span></label>
+</div>
+<p class="error" id="err-deficiencia" role="alert" hidden></p>
+</fieldset>
+<div class="field">
+<label for="senha">Senha</label>
+<input class="input" id="senha" name="senha" type="password" placeholder="Crie sua senha" aria-describedby="err-senha senha-hint" autocomplete="new-password" minlength="8" required>
+<p class="field-hint" id="senha-hint">Use pelo menos 8 caracteres.</p><p class="error" id="err-senha" role="alert" hidden></p>
+</div>
+<div class="field">
+<label for="senha2">Confirmar senha</label>
+<input class="input" id="senha2" name="senha2" type="password" placeholder="Digite a senha novamente" aria-describedby="err-senha2" autocomplete="new-password" required>
+<p class="error" id="err-senha2" role="alert" hidden></p>
+</div>
+<button type="submit" class="btn-mint">Criar conta</button>
+<a class="form-link" href="login.html">Já tem uma conta? Entre aqui</a>
+</form>
+</main></div>
+<noscript><p style="padding:16px;text-align:center">Este site precisa do JavaScript ativado para funcionar.</p></noscript>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script src="js/vagas-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
