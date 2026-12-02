@@ -2,7 +2,7 @@
 
 Site de vagas de emprego para Pessoas com Deficiência (PcD), feito com HTML, CSS e JavaScript puro. É um protótipo front-end: os dados ficam no navegador (localStorage), sem servidor.
 
-Link da aplicação: 
+Link da aplicação: https://estevan-pulupa.github.io/Trampo-Acessivel/
 
 Deploy e funcionamento: O index.html fica na raiz do repositório e todos os caminhos de CSS, JS e imagens são relativos (css/style.css, js/app.js, img/...). Não há etapa de build nem dependência local, então o GitHub Pages serve o site direto, sem tela em branco nem lista de pastas. As páginas internas verificam o login e, sem ele, levam para a tela de entrar.
 
